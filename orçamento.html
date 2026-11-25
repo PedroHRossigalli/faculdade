@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orçamento</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1><b>Caneca e Artes</b></h1>
+        <p><b>Conheça nossas opções!</b></p>
+    </header>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="catálogo.html">Catálogo</a>
+        <a href="comofunciona.html">Como Funciona</a>
+        <a href="orçamento.html">Orçamento</a>
+    </nav>
+
+    <main>
+        <section>
+
+            <br><p><b>Nome Completo</b></p>
+            <input type="text"
+                placeholder="Digite seu nome"
+                minlength="5"
+                required> <br>
+
+            <p><b>Telefone/Whatsapp</b></p>
+            <input type="tel"
+                placeholder="(00)00000-0000"
+                minlength="14"
+                maxlength="14"
+                required
+                autocomplete="tel"> <br>
+          
+            <p><b>Qual produto deseja personalizar?</b></p>
+                <select id="produto" name="produto" required>
+                    <option value="" disabled selected>Escolha um produto</option>
+                    <option value="caneca">Caneca</option>
+                    <option value="camiseta">Squeeze</option>
+                    <option value="chaveiro">Toalha</option>
+                    <option value="almofada">Chinelo</option>
+                    <option value="almofada">Caderno</option>
+                    <option value="almofada">Camiseta</option>
+                </select>
+
+            <p><b>Quantidade</b></p>
+            <input type="number"
+                id="quantidade"
+                name="quantidade"
+                min="1"
+                max="100"
+                value="1"
+                required>
+
+            <p><b>Descreva como gostaria da personalização</b></p>
+            <textarea id="personalizacao" name="personalizacao" rows="4" cols="50" placeholder="Digite aqui..." required></textarea><br>
+
+            <p><b>Para quando precisa do pedido?</b></p>
+            <input type="date" id="data" name="data" required><br>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>@caneca_e_artes</p>
+        <!-- não esquecer da parte rosa -->
+    </footer>
+</body>
+</html>
