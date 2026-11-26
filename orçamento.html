@@ -4,82 +4,110 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Orçamento</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+    rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <link rel="stylesheet" href="style.css">
+    <style>
+        .erro-campo{
+    
+            font-weight: 500;
+            color: white;
+            text-shadow: 
+            0 0 5px black;
+        }
+
+        p{
+            margin: 0;
+        }
+
+        div{
+            width: 100%;
+        }
+    </style>
 </head>
 <body>
     <header>
-        <h1><b>Caneca e Artes</b></h1>
-        <p><b>Conheça nossas opções!</b></p>
+        <h1 class="titlo">Caneca e Artes</h1>
+        <p class="subtitle">Solicite o orçamento da sua encomenda!</p>
     </header>
 
-    <nav>
-        <a href="index.html">Início</a>
-        <a href="catálogo.html">Catálogo</a>
-        <a href="comofunciona.html">Como Funciona</a>
-        <a href="orçamento.html">Orçamento</a>
-    </nav>
+    <div class="sobrepor">
+        <nav class="flutua">
+            <a href="index.html">Início</a><span> | </span>
+            <a href="catálogo.html">Catálogo</a><span> | </span>
+            <a href="comofunciona.html">Como Funciona</a><span> | </span>
+            <a href="orçamento.html" class="selecionado">Orçamento</a><br>
+        </nav>
+    </div>
 
-    <main>
-        <section>
-
-            <form id="form-orcamento" action="orcamento.jsp" method="post">
-                <br><p><b>Nome Completo</b></p>
+    <main class="d-flex justify-content-center">
+        <form method="post" action="orçamento.jsp" id="form-orcamento" class="formulario d-flex flex-column align-items-start" style="gap: 20px;">
+            <div>
+                <p><b>Nome Completo</b></p>
                 <input type="text"
                     id="nome"
-                    name="nome"
                     placeholder="Digite seu nome"
-                    minlength="5"
-                    required> <br>
+                    minlength="5">
+            </div>
+            <span id="erro-nome" class="erro-campo" aria-live="polite"></span>
 
-                <p><b>Telefone/Whatsapp</b></p>
-                <input type="tel"
+            <div>
+            <p><b>Telefone/Whatsapp</b></p>
+          
+            <input type="tel"
                     id="telefone"
-                    name="telefone"
                     placeholder="(00)00000-0000"
                     minlength="14"
                     maxlength="14"
-                    required
-                    autocomplete="tel"> <br>
-            
+                    autocomplete="tel">
+            </div>
+             <span id="erro-telefone" class="erro-campo" aria-live="polite"></span>
+
+            <div>
                 <p><b>Qual produto deseja personalizar?</b></p>
-                    <select id="produto" name="produto" required>
+                    <select id="produto" name="produto">
                         <option value="" disabled selected>Escolha um produto</option>
                         <option value="caneca">Caneca</option>
-                        <option value="squeeze">Squeeze</option>
-                        <option value="toalha">Toalha</option>
-                        <option value="chinelo">Chinelo</option>
-                        <option value="caderno">Caderno</option>
-                        <option value="camiseta">Camiseta</option>
+                        <option value="camiseta">Squeeze</option>
+                        <option value="chaveiro">Toalha</option>
+                        <option value="almofada">Chinelo</option>
+                        <option value="almofada">Caderno</option>
+                        <option value="almofada">Camiseta</option>
                     </select>
+            </div>
+             <span id="erro-produto" class="erro-campo" aria-live="polite"></span>
 
-                <p><b>Quantidade</b></p>
-                <input type="number"
-                    id="quantidade"
-                    name="quantidade"
-                    min="1"
-                    max="100"
-                    value="1"
-                    required>
+            <div>
+            <p><b>Quantidade</b></p>
+            <input type="number"
+                id="quantidade"
+                name="quantidade">
+            </div>
+             <span id="erro-quantidade" class="erro-campo" aria-live="polite"></span>
 
+            <div>
                 <p><b>Descreva como gostaria da personalização</b></p>
-                <textarea id="personalizacao" name="personalizacao" rows="4" cols="50" placeholder="Digite aqui..." required></textarea><br>
+                <textarea id="personalizacao" name="personalizacao" rows="4" cols="50" placeholder="Digite aqui..."></textarea><br>
+            </div>
+             <span id="erro-personalizacao" class="erro-campo" aria-live="polite"></span>
 
+
+            <div>
                 <p><b>Para quando precisa do pedido?</b></p>
-                <input type="date" id="data" name="data" required><br>
+                <input type="date" id="data" name="data"><br>
+            </div>
+            <span id="erro-data" class="erro-campo" aria-live="polite"></span>
 
-                <button type="submit">Enviar</button>
-
-            </form>
-
-        </section>
+            <button class="botao" type="submit">Enviar</button>
+        </form>
     </main>
 
     <footer>
-        <p>@caneca_e_artes</p>
+        <p class="txt-footer">@caneca_e_artes</p>
         <!-- não esquecer da parte rosa -->
     </footer>
 
-    <script src="js/script.js"></script>
+    <script  src="js/script.js"></script>
 
 </body>
 </html>

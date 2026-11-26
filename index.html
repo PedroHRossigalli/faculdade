@@ -4,7 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Caneca e Arte</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+    rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <link rel="stylesheet" href="style.css">
+    <style>
+        p{
+            font-weight: 500;
+            color: white;
+            text-shadow: 
+            0 0 5px black;
+        }
+
+        h1{
+            color: white;
+            text-shadow: 
+            -3px 0 #db00b6,
+             0 0 5px black;
+        }
+    </style>
 </head>
 
     <!-- atenção 
@@ -16,55 +33,72 @@
     <!-- Fundo rosa que fica atrás do caneca e artes: https://images.unsplash.com/photo-1570475735025-6cd1cd5c779d?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D
     Fonte "caneca e artes" -> se achar uma mais parecida pode usar: https://fonts.google.com/specimen/Alex+Brush?preview.script=Latn (ctrl + click pra abrir a fonte) -->
     <header>
-        <h1><b>Caneca e Artes</b></h1>
+        <div class="cabecalho">
+            <h1 class="titlo">Caneca e Artes</h1>
+        </div>
     </header>
 
     <!-- Botões que estão linkados aos outros aquivos -->
-    <nav>
-        <a href="index.html">Início</a>
-        <a href="catálogo.html">Catálogo</a>
-        <a href="comofunciona.html">Como Funciona</a>
-        <a href="orçamento.html">Orçamento</a>
-    </nav>
+    <div class="sobrepor"> 
+        <nav class="flutua">
+            <a class="selecionado" href="index.html">Início</a><span> | </span>
+            <a href="catálogo.html">Catálogo</a><span> | </span>
+            <a href="comofunciona.html">Como Funciona</a><span> | </span>
+            <a href="orçamento.html">Orçamento</a>
+        </nav>
+    </div>
 
     <!-- Corpo do Site -->
-    <main>
+    <main id="index">
         <!-- Aqui vou começar com aquelas imagens e textos apresentativos que aparecem na primeira página do site, então vou jogar uma img com o texto em baixo de cada um, e tu 
          arruma no css -->
-        
-        <!-- 1 -->
-         <section>
-            <img src="imagens/primeirafoto.jpg" alt="Foto do produto.">
-            <p>A Caneca e Artes é um negócio especializado na produção de itens personalizados por meio de sublimação, oferecendo produtos como canecas, garrafas e chaveiros. Cada peça
-            é desenvolvida com carinho e atenção aos detalhes, buscando atender às preferências de cada cliente e transformar ideias em produtos únicos.</p>
-         </section>
+            <!-- 1 -->
+         <div class="margem d-flex justify-content-center">
+            <section class="alinhar-index d-flex align-items-center gap-4 justify-content-center">
+                <div>
+                    <img class="index-img" src="imagens/primeirafoto.jpg" alt="Foto do produto.">
+                </div>
+                <div class="guarda-resumo">
+                    <p class="resumo">A Caneca e Artes é um negócio especializado na produção de itens personalizados por meio de sublimação, oferecendo produtos como canecas, garrafas e chaveiros. Cada peça
+                    é desenvolvida com carinho e atenção aos detalhes, buscando atender às preferências de cada cliente e transformar ideias em produtos únicos.</p>
+            </div>      
+            </section>
+         </div>
+
+         <div class="d-flex justify-content-center">
+            <div class="linha3 margem">
+                    <div role="presentation"></div>
+            </div>
+         </div>  
         
         <!-- 2-->
-         <section>
-            <a href="catálogo.html">
-                <img src="imagens/segundafoto.jpg" alt="Foto do produto 2.">
-            </a>
-            <h1>Catálogo de Produtos</h1>
-            <p>Descubra nossos itens personalizados!</p>
-         </section>
-         
-        <!-- 3 -->
-         <section>
-            <a href="orçamento.html">
-                <img src="imagens/terceirafoto.jpg" alt="Foto do produto 3.">
-            </a>
-            <h1>Orçamento</h1>
-            <p>Solicite o orçamento do produto que deseja!</p>
-           
-         </section>
+
+        <div class="d-flex justify-content-center" style="gap: 15.7%;">
+            <section class="d-flex flex-column align-items-center">
+                <a href="catálogo.html">
+                    <img class="index-img margem" src="imagens/segundafoto.jpg" alt="Foto do produto 2.">
+                </a>
+                <h1>Catálogo de Produtos</h1>
+                <p>Descubra nossos itens personalizados!</p>
+            </section>
+            
+            <!-- 3 -->
+            <section class="d-flex flex-column align-items-center">
+                <a href="orçamento.html">
+                    <img class="index-img margem" src="imagens/terceirafoto.jpg" alt="Foto do produto 3.">
+                </a>
+                <h1>Orçamento</h1>
+                <p>Solicite o orçamento do produto que deseja!</p>
+            </section>
+         </div>
     </main>
 
     <!-- Só colocar aquela msm imagem soq em baixo, junto com o @ do caneca e artes -->
-    <footer>
-        <p>@caneca_e_artes</p>
-    </footer>
+     <footer>
+        <p class="txt-footer">@caneca_e_artes</p>
+     </footer>
 
-    <script src="js/script.js"></script>
+     <script src="js/script.js"></script>
 
 </body>
 </html>

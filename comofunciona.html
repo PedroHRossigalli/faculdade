@@ -4,57 +4,103 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Como Funciona</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <link rel="stylesheet" href="style.css">
+    <style>
+        p{
+            text-align: justify;
+        }
+        h3{
+            text-align: center;
+        }
+
+        .duvida{
+            text-align: justify;
+        }
+
+        h2{
+            text-align: center;
+        }
+    </style>
 </head>
 <body>
     <header>
-        <h1><b>Caneca e Artes</b></h1>
-        <p><b>Conheça nossas opções!</b></p>
+        <h1 class="titlo">Canecas e Artes</h1>
+        <p class="subtitle"><b>Entenda como funciona o processo do seu pedido</b></p>
     </header>
 
-    <nav>
-        <a href="index.html">Início</a>
-        <a href="catálogo.html">Catálogo</a>
-        <a href="comofunciona.html">Como Funciona</a>
-        <a href="orçamento.html">Orçamento</a><br>
-    </nav>
+    <div class="sobrepor">
+        <nav class="flutua">
+            <a href="index.html">Início</a><span> | </span>
+            <a href="catálogo.html">Catálogo</a><span> | </span>
+            <a href="comofunciona.html" class="selecionado">Como Funciona</a><span> | </span>
+            <a href="orçamento.html">Orçamento</a><br>
+        </nav>
+    </div>
 
     <main>
-        <br><section>
-            <h3><b>Entre em contato</b></h3>
-            <p>Solicite o orçamento pelo site, informando qual produto deseja e como quer a personalização.</p>
-        
-            <h3><b>Criação da arte</b></h3>
-            <p>A arte é desenvolvida com base na sua ideia e enviada para aprovação.</p>
+        <div class="d-flex justify-content-center">
+            <div>
+                <br><section class="grade-como">
+                    <div class="passos" id="p1">
+                        <h3><b>1. Entre em contato</b></h3>
+                        <p>Solicite o orçamento pelo site, informando qual produto deseja e como quer a personalização.</p>
+                    </div>
 
-            <h3><b>Aprovação do cliente</b></h3>
-            <p>Após conferir e aprovar o modelo, o pedido segue para produção.</p>
+                    <div class="passos" id="p2">
+                        <h3><b>2. Criação da arte</b></h3>
+                        <p>A arte é desenvolvida com base na sua ideia e enviada para aprovação.</p>
+                    </div>
 
-            <h3><b>Produção do pedido</b></h3>
-            <p>O produto é confeccionado com cuidado e atenção aos detalhes.</p>
+                    <div class="passos" id="p3">
+                        <h3><b>3. Aprovação do cliente</b></h3>
+                        <p>Após conferir e aprovar o modelo, o pedido segue para produção.</p>
+                    </div>
 
-            <h3><b>Prazo de entrega</b></h3>
-            <p>O prazo varia conforme a quantidade, mas geralmente fica entre 3 a 4 dias.</p>
+                    <div class="passos" id="p4">
+                        <h3><b>4. Produção do pedido</b></h3>
+                        <p>O produto é confeccionado com cuidado e atenção aos detalhes.</p>
+                    </div>
 
-            <h3><b>Retirada do produto</b></h3>
-            <p>Quando estiver pronto, você será avisado para retirada. Pode retirar pessoalmente ou, se preferir, solicitar um aplicativo de entrega.</p>
-        </section>
+                    <div class="passos" id="p5">
+                        <h3><b>5. Prazo de entrega</b></h3>
+                        <p>O prazo varia conforme a quantidade, mas geralmente fica entre 3 a 4 dias.</p>
+                    </div>
 
-        <section>
-            <br><h2><b>Dúvidas frequentes</b></h2>
-            <h3><b>•  É possível personalizar um item que eu já possua (ex: caneca)? </b></h3>
-            <p>Não. Os produtos precisam ser próprios para sublimação, pois possuem uma superfície específica para a personalização.</p><br>
-            <h3><b>•  O valor muda de acordo com a arte? </b></h3>
-            <p>Não. O valor é definido pelo tipo de produto. Apenas em alguns casos específicos, como camisetas com personalização frente e verso, pode haver acréscimo. </p>
-        </section>  
+                    <div class="passos" id="p6">
+                        <h3><b>6. Retirada do produto</b></h3>
+                        <p>Quando estiver pronto, você será avisado para retirada. Pode retirar pessoalmente ou, se preferir, solicitar um aplicativo de entrega.</p>
+                    </div>    
+                </section>
+
+                  <div class="d-flex justify-content-center">
+            <div class="linha3 margem">
+                    <div role="presentation"></div>
+            </div>
+         </div>  
+
+                <section id="duvidas" class="duvidas passos">
+                    <h2><b>Dúvidas frequentes</b></h2><br>
+                    <div class="seletor">
+                        <h3 class="duvida"><b>•  É possível personalizar um item que eu já possua (ex: caneca)? </b></h3>
+                    </div>
+                    <p>Não. Os produtos precisam ser próprios para sublimação, pois possuem uma superfície específica para a personalização.</p><br>
+                    <div class="seletor">
+                        <h3 class="duvida"><b>•  O valor muda de acordo com a arte? </b></h3>
+                    </div>
+                    <p>Não. O valor é definido pelo tipo de produto. Apenas em alguns casos específicos, como camisetas com personalização frente e verso, pode haver acréscimo. </p>
+                </section>  
+            </div>
+        </div>
     </main>
 
     <footer>
-        <p>@caneca_e_artes</p>
+        <p class="txt-footer">@caneca_e_artes</p>
         <!-- não esquecer da parte rosa -->
     </footer>
 
-    <script src="js/script.js"></script>
+     <script src="js/script.js"></script>
 
 </body>
 </html>

@@ -1,0 +1,319 @@
+body{
+  margin: 0;
+}
+
+header{
+  background-size: 100% 100%;
+  background-position: center;
+  background-image: url(https://images.unsplash.com/photo-1570475735025-6cd1cd5c779d?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D);
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+@font-face {
+  font-family: "Dancing Script";
+  src: url(./fontes/Dancing_Script/DancingScript-VariableFont_wght.ttf) format("truetype");
+}
+
+.titlo{
+  text-align: center;
+  font-weight: 400;
+  font-family: 'Dancing Script', serif;
+  color: white;
+  text-shadow: 
+  0 0 5px black,
+  0 0 5px black;
+  font-size: 5rem;
+}
+
+.subtitle{
+  text-align: center;
+  color: white;
+  text-shadow: 
+  0 0 5px black,
+  0 0 5px black;
+  font-size: 20px;
+  font-family: sans-serif;
+}
+
+.sobrepor{
+  position: relative;
+  z-index: 10;
+  height: 0;
+  
+}
+
+.flutua{
+  position: absolute;
+  top: 1;
+  left: 50% ; 
+  transform: translate(-50%, -50%);
+  background-color: white;
+  padding: 10px;
+  padding-bottom: 5px;
+  padding-top: 3px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px 2px black;
+ 
+}
+
+a{
+  color: gray;
+  text-decoration: none;
+  font-weight: 500;
+  transition:  
+  color 0.1s ease-in-out,
+  font-size 0.1s ease-in-out;
+}
+
+a:hover{
+  color: black;
+  font-size: 15px;
+}
+
+.selecionado{
+  color: black;
+}
+
+/*Meio do catálogo*/
+
+main{
+  background-color: #ffdbe3;
+  padding-bottom: 40px;
+  padding-top: 40px;
+}
+
+.carrossel{
+  width: 280px;
+}
+
+.txt-carro{
+  padding: 20px;
+  padding-bottom: 0;
+  padding-top: 0;
+}
+
+.conteudo-carro{
+  text-align: center;
+}
+
+.linha1{
+  grid-area: l1;
+}
+
+.linha2{
+  grid-area: l2;
+}
+
+.linha1, .linha2{
+  width: 150%;
+  height: 2px;
+  background-color: gray;
+  position: absolute;
+  transform: translate(-16.5%);
+  border-radius: 20%;
+}
+
+.grade{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+   "c1 c2"
+   "l1 l1"
+   "c3 c4"
+   "l2 l2"
+   "c5 c6";
+   column-gap: 250px;
+   row-gap: 50px;
+   position: relative;
+}
+
+.c1{
+  grid-area: c1;
+}
+
+.c2{
+  grid-area: c2;
+}
+
+.c3{
+  grid-area: c3;
+}
+
+.c4{
+  grid-area: c4;
+}
+
+.c5{
+  grid-area: c5;
+}
+
+.c6{
+  grid-area: c6;
+}
+
+/*index*/
+
+
+.index-img{
+  width: 300px;
+  border: 10px solid brown;
+}
+
+.guarda-resumo{
+  padding: 30px;
+  padding-right: 30px;
+}
+
+.alinhar-index{
+  padding-left: 20%;
+  padding-right: 20%;
+}
+
+.margem{
+  margin-bottom: 20px;
+}
+
+.linha3{
+  width: 65%;
+  height: 2px;
+  background-color: gray;
+  border-radius: 20%;
+}
+
+/*Como Funciona*/
+
+.grade-como{
+  display: grid;
+  gap: 60px;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+   "p1 p2"
+   "p3 p4"
+   "p5 p6"
+   "duv duv";
+   margin-left: 60px;
+   margin-right: 60px;
+   padding-left: 20px;
+   padding-right: 20px;
+}
+
+.passos{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: whitesmoke;
+  border: 15px solid whitesmoke;
+  border-radius: 30px;
+  box-shadow: 0 0 20px 2px gray;
+}
+
+#p1{
+  grid-area: p1;
+}
+
+
+#p2{
+  grid-area: p2;
+}
+
+
+#p3{
+  grid-area: p3;
+}
+
+
+#p4{
+  grid-area: p4;
+}
+
+
+#p5{
+  grid-area: p5;
+}
+
+
+#p6{
+  grid-area: p6;
+}
+
+.duvidas{
+  grid-area: duv;
+  margin-left: 60px;
+  margin-right: 60px;
+  margin-top: 30px;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+#duvidas{
+  align-items: normal;
+}
+
+.insta{
+  transition: none;
+  color: #db00b6;
+}
+
+.insta:hover{
+  color: purple;
+  font-size: 100%;
+}
+
+/*orçamento*/
+
+input, textarea, select{
+  border: 0;
+  border-radius: 7px;
+  padding: 5px;
+  padding-top: 1px;
+  padding-bottom: 1px;
+  width: 100%;
+}
+
+.formulario{
+  width: 80%;
+}
+
+.botao{
+  border: 0;
+  background-color: #db00b6;
+  color: white;
+  border-radius: 50px;
+  padding: 5px;
+  width: 100px;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.botao:hover{
+  background-color: purple;
+}
+
+/*footer*/
+
+footer{
+  background-image: url(https://images.unsplash.com/photo-1570475735025-6cd1cd5c779d?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D);
+  background-size: 100% 100%;
+  background-position: center;
+  padding-bottom: 40px;
+  padding-top: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.txt-footer{
+  font-size: 130%;
+  font-weight: 500;
+  color: white;
+  text-shadow: 
+  0 0 5px black,
+  0 0 5px black; 
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel-item {
+    transition: transform 0.6s ease-in-out !important;
+  }
+}
