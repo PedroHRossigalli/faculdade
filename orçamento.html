@@ -28,8 +28,8 @@
                     id="nome"
                     name="nome"
                     placeholder="Digite seu nome"
-                    minlength="5"
-                    required> <br>
+                    >
+                <span id="erro-nome" class="erro-campo" aria-live="polite"></span>
 
                 <p><b>Telefone/Whatsapp</b></p>
                 <input type="tel"
@@ -38,11 +38,11 @@
                     placeholder="(00)00000-0000"
                     minlength="14"
                     maxlength="14"
-                    required
-                    autocomplete="tel"> <br>
+                    autocomplete="tel">
+                <span id="erro-telefone" class="erro-campo" aria-live="polite"></span>
             
                 <p><b>Qual produto deseja personalizar?</b></p>
-                    <select id="produto" name="produto" required>
+                    <select id="produto" name="produto" >
                         <option value="" disabled selected>Escolha um produto</option>
                         <option value="caneca">Caneca</option>
                         <option value="squeeze">Squeeze</option>
@@ -51,21 +51,23 @@
                         <option value="caderno">Caderno</option>
                         <option value="camiseta">Camiseta</option>
                     </select>
+                <span id="erro-produto" class="erro-campo" aria-live="polite"></span>
 
                 <p><b>Quantidade</b></p>
                 <input type="number"
                     id="quantidade"
                     name="quantidade"
-                    min="1"
-                    max="100"
                     value="1"
-                    required>
+                    >
+                <span id="erro-quantidade" class="erro-campo" aria-live="polite"></span>
 
                 <p><b>Descreva como gostaria da personalização</b></p>
-                <textarea id="personalizacao" name="personalizacao" rows="4" cols="50" placeholder="Digite aqui..." required></textarea><br>
+                <textarea id="personalizacao" name="personalizacao" rows="4" cols="50" placeholder="Digite aqui..." ></textarea>
+                <span id="erro-personalizacao" class="erro-campo" aria-live="polite"></span>
 
                 <p><b>Para quando precisa do pedido?</b></p>
-                <input type="date" id="data" name="data" required><br>
+                <input type="date" id="data" name="data" >
+                <span id="erro-data" class="erro-campo" aria-live="polite"></span>
 
                 <button type="submit">Enviar</button>
 
