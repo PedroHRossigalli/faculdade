@@ -44,6 +44,7 @@ if (secaoFAQ) {
 
 // VALIDAÇÃO DO FORMULÁRIO DE ORÇAMENTO
 
+
 const formulario = document.getElementById("form-orcamento");
 
 if (formulario) {
@@ -183,3 +184,4 @@ campoTelefone.addEventListener("input", function() {
         }
     });
 }
+
