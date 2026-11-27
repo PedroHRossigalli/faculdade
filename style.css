@@ -276,7 +276,7 @@ input, textarea, select{
   width: 80%;
 }
 
-.botao{
+#botao-enviar{
   border: 0;
   background-color: #db00b6;
   color: white;
@@ -285,10 +285,32 @@ input, textarea, select{
   width: 100px;
   transition: background-color 0.2s ease-in-out;
 }
-
-.botao:hover{
-  background-color: purple;
+#botao-enviar:hover{
+  background-color: #7e0083;
 }
+
+#botao-limpar{
+  border: 0;
+  background-color: #ffeafc;
+  color: rgb(115, 115, 115);
+  border-radius: 50px;
+  padding: 5px;
+  width: 100px;
+  transition: background-color 0.2s ease-in-out;
+}
+#botao-limpar:hover{
+  background-color: rgb(152, 152, 152);
+}
+
+.erro-campo {
+    display: block;
+    color: #ffffff;
+    background-color: #ff9ddb;
+    font-size: 0.875rem;
+    margin-top: 5px;
+    font-family: inherit;
+}
+
 
 /*footer*/
 

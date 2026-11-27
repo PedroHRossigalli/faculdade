@@ -3,44 +3,44 @@
 <%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
 
 <%
-    // configura a leitura dos dados recebidos em UTF-8
+    // Configura a leitura dos dados recebidos em UTF-8
     request.setCharacterEncoding("UTF-8");
 
-    // recebe os dados enviados pelo formulário HTML
+    // Recebe os dados enviados pelo formulário HTML
     String nome = request.getParameter("nome");
     String telefone = request.getParameter("telefone");
     String produto = request.getParameter("produto");
     String descricao = request.getParameter("personalizacao");
     String prazo = request.getParameter("data");
 
-    // recebe a quantidade como texto pra converter dps (n sei pq mas o chat falou pra faze)
+    // Recebe a quantidade como texto para converter depois
     String quantidadeTexto = request.getParameter("quantidade");
 
     try {
 
-        // converte a quantidade de texto para número inteiro
+        // Converte a quantidade para número inteiro
         int quantidade = Integer.parseInt(quantidadeTexto);
 
-        // carrega o driver JDBC do MySQL que tive que baixar
+        // Carrega o driver JDBC do MySQL
         Class.forName("com.mysql.cj.jdbc.Driver");
 
-        // informações para conectar ao banco de dados
+        // Informações para conectar ao banco de dados
         String url = "jdbc:mysql://localhost:3306/caneca_artes";
         String usuario = "root";
         String senha = "";
 
-        // conexão com o MySQL
+        // Conexão com o MySQL
         Connection conexao = DriverManager.getConnection(url, usuario, senha);
 
-        // comando SQL para inserir os dados na tabela
+        // Comando SQL para inserir os dados na tabela
         String sql = "INSERT INTO orcamentos " +
                      "(nome_cliente, telefone, produto, quantidade, descricao, prazo) " +
                      "VALUES (?, ?, ?, ?, ?, ?)";
 
-        // prepara o comando para receber os valores
+        // Prepara o comando para receber os valores
         PreparedStatement comando = conexao.prepareStatement(sql);
 
-        // substitui cada interrogação pelos respectivos dados
+        // Substitui cada interrogação pelos respectivos valores
         comando.setString(1, nome);
         comando.setString(2, telefone);
         comando.setString(3, produto);
@@ -48,31 +48,204 @@
         comando.setString(5, descricao);
         comando.setDate(6, java.sql.Date.valueOf(prazo));
 
-        // faz a inserção no banco de dados
+        // Faz a inserção no banco de dados
         comando.executeUpdate();
 
-        // fecha o comando e a conexão
+        // Fecha o comando e a conexão
         comando.close();
         conexao.close();
 
 %>
 
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orçamento enviado</title>
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background-color: #ffdbe3;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .caixa-resultado {
+            background-color: white;
+            width: 100%;
+            max-width: 550px;
+            padding: 40px;
+            border-radius: 25px;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+            box-sizing: border-box;
+        }
+
+        .caixa-resultado h1 {
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .caixa-resultado p {
+            font-size: 16px;
+            color: #666;
+            line-height: 1.5;
+            margin-bottom: 25px;
+        }
+
+        .sucesso h1 {
+            color: #ff4bc0;
+        }
+
+        .botao-resultado {
+            display: inline-block;
+            background-color: #ff75cf;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            transition: background-color 0.2s ease-in-out;
+        }
+
+        .botao-resultado:hover {
+            background-color: #7e0083;
+            color: white;
+        }
+
+        .erro h1 {
+            color: #c03955;
+        }
+
+        .erro-tecnico {
+            margin-top: 25px;
+            font-size: 12px !important;
+            color: #999 !important;
+            overflow-wrap: anywhere;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="caixa-resultado sucesso">
+
         <h1>Orçamento enviado com sucesso!</h1>
-        <p>Recebemos sua solicitação. Obrigado por escolher a Caneca e Artes!</p>
-        <a href="index.html">Voltar ao início</a>
+
+        <p>
+            Recebemos sua solicitação.<br>
+            Obrigado por escolher a Caneca e Artes!
+        </p>
+
+        <a class="botao-resultado" href="index.html">
+            Voltar ao início
+        </a>
+
+    </div>
+
+</body>
+</html>
 
 <%
     } catch (Exception erro) {
-
-        // exibe uma mensagem caso aconteça algum problema
 %>
 
-        <h1>Não foi possível enviar seu orçamento.</h1>
-        <p>Ocorreu um erro ao processar sua solicitação.</p>
-        <a href="orçamento.html">Voltar ao formulário</a>
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erro no orçamento</title>
 
-        <p>Erro técnico: <%= erro.getMessage() %></p>
-        // esse aqui acho bom deixar enquanto n ta pronto mas depois tira
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background-color: #ffdbe3;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .caixa-resultado {
+            background-color: white;
+            width: 100%;
+            max-width: 550px;
+            padding: 40px;
+            border-radius: 25px;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+            box-sizing: border-box;
+        }
+
+        .erro h1 {
+            color: #c03955;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .caixa-resultado p {
+            font-size: 16px;
+            color: #666;
+            line-height: 1.5;
+            margin-bottom: 25px;
+        }
+
+        .botao-resultado {
+            display: inline-block;
+            background-color: #ff75cf;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            transition: background-color 0.2s ease-in-out;
+        }
+
+        .botao-resultado:hover {
+            background-color: #7e0083;
+            color: white;
+        }
+
+        .erro-tecnico {
+            margin-top: 25px;
+            font-size: 12px !important;
+            color: #999 !important;
+            overflow-wrap: anywhere;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="caixa-resultado erro">
+
+        <h1>Não foi possível enviar seu orçamento.</h1>
+
+        <p>
+            Ocorreu um erro ao processar sua solicitação.
+        </p>
+
+        <a class="botao-resultado" href="orçamento.html">
+            Voltar ao formulário
+        </a>
+
+        <p class="erro-tecnico">
+            Erro técnico: <%= erro.getMessage() %>
+        </p>
+
+    </div>
+
+</body>
+</html>
 
 <%
     }
