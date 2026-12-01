@@ -17,21 +17,17 @@ header{
 
 .titlo{
   text-align: center;
-  font-weight: 400;
-  font-family: 'Dancing Script', serif;
   color: white;
-  text-shadow: 
-  0 0 5px black,
-  0 0 5px black;
-  font-size: 5rem;
+  font-family:'Alex Brush', cursive;
+  font-size: 100px;
 }
 
 .subtitle{
   text-align: center;
   color: white;
   text-shadow: 
-  0 0 5px black,
-  0 0 5px black;
+  0 0 5px rgba(0, 0, 0, 0.521),
+  0 0 5px rgba(0, 0, 0, 0.521);
   font-size: 20px;
   font-family: sans-serif;
 }
@@ -53,7 +49,7 @@ header{
   padding-bottom: 5px;
   padding-top: 3px;
   border-radius: 10px;
-  box-shadow: 0 0 10px 2px black;
+  box-shadow: 0 0 10px 2px rgba(0, 0, 0, 0.521);
  
 }
 
@@ -64,6 +60,19 @@ a{
   transition:  
   color 0.1s ease-in-out,
   font-size 0.1s ease-in-out;
+}
+
+.instacu{
+  color: white;
+}
+
+.naobuga{
+  color: white;
+}
+
+.instacu:hover{
+  color: #ececec;
+  font-size: 15px;
 }
 
 a:hover{
@@ -78,7 +87,7 @@ a:hover{
 /*Meio do catálogo*/
 
 main{
-  background-color: #ffdbe3;
+  background-color: #fae8ec;
   padding-bottom: 40px;
   padding-top: 40px;
 }
@@ -278,7 +287,7 @@ input, textarea, select{
 
 #botao-enviar{
   border: 0;
-  background-color: #db00b6;
+  background-color: #fd7de8;
   color: white;
   border-radius: 50px;
   padding: 5px;
@@ -291,15 +300,15 @@ input, textarea, select{
 
 #botao-limpar{
   border: 0;
-  background-color: #ffeafc;
-  color: rgb(115, 115, 115);
+  background-color: #ffffff;
+  color: rgb(71, 71, 71);
   border-radius: 50px;
   padding: 5px;
   width: 100px;
   transition: background-color 0.2s ease-in-out;
 }
 #botao-limpar:hover{
-  background-color: rgb(152, 152, 152);
+  background-color:#7e0083;
 }
 
 .erro-campo {
@@ -328,10 +337,10 @@ footer{
 .txt-footer{
   font-size: 130%;
   font-weight: 500;
-  color: white;
+  color: rgb(255, 255, 255);
   text-shadow: 
-  0 0 5px black,
-  0 0 5px black; 
+  0 0 5px rgba(0, 0, 0, 0.445),
+  0 0 5px rgba(0, 0, 0, 0.445); 
 }
 
 @media (prefers-reduced-motion: reduce) {
