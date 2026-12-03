@@ -1,6 +1,6 @@
 
 /* 
-    PERGUNTAS FREQUENTES fiz com ajuda do chapgpt :D
+    PERGUNTAS FREQUENTES
 */
 
 // localiza a seção de dúvidas frequentes
